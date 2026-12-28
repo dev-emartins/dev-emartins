@@ -1,14 +1,11 @@
 import { ButtonLink, Card, GraphicCard } from "@/components/ui";
-import { 
-  FaCloud, FaGlobe, FaMobileScreen, 
-  FaChartArea, FaServer, FaLaptopCode
-} from "react-icons/fa6";
+import { Computer, Server, Cloud, ChartBarDecreasing, Globe, SmartphoneUserRound } from "lucide-react";
 
 function Skills() {
   const skillCategories = [
     {
       title: "Frontend",
-      icon: FaLaptopCode,
+      icon: Computer,
       items: [
         { name: "React (Vite)", level: 90 },
         { name: "HTML", level: 95 },
@@ -18,7 +15,7 @@ function Skills() {
     },
     {
       title: "Backend",
-      icon: FaServer,
+      icon: Server,
       items: [
         { name: "Java", level: 85 },
         { name: "Spring Boot", level: 82 },
@@ -28,7 +25,7 @@ function Skills() {
     },
     {
       title: "Cloud & DevOps",
-      icon: FaCloud,
+      icon: Cloud,
       items: [
         { name: "AWS", level: 75 },
         { name: "Docker", level: 82 },
@@ -38,7 +35,7 @@ function Skills() {
     },
     {
       title: "Monitoramento & Logging",
-      icon: FaChartArea,
+      icon: ChartBarDecreasing,
       items: [
         { name: "Prometheus", level: 75 },
         { name: "Grafana", level: 82 },
@@ -57,17 +54,17 @@ function Skills() {
 
   const cards = [
         {
-        icon: FaGlobe,
+        icon: Globe,
         title: "Desenvolvimento Web",
         desc: "Aplicações modernas, performáticas e com excelente experiência do usuário"
         },
         {
-        icon: FaMobileScreen,
+        icon: SmartphoneUserRound,
         title: "Mobile First",
         desc: "Design responsivo, fluido e otimizado para todos os dispositivos"
         },
         {
-        icon: FaCloud,
+        icon: Cloud,
         title: "Cloud & Escalabilidade",
         desc: "Arquiteturas cloud-native, seguras e preparadas para crescer"
         },

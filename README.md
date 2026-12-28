@@ -1,53 +1,16 @@
-# 👋🏽 *Hello, welcome to my GitHub profile.*
+# React + Vite
 
-### About me
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-> 🧑🏾 My name is **Everaldo Martins**
+Currently, two official plugins are available:
 
-> 👨🏽‍🎓 *I am a **Computer Technician** — **IFPB**.*
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-> 👨🏽‍💻 *Currently studying **Computer Science** at **UEPB**.*
+## React Compiler
 
-> 👨🏽‍💼 Desenvolvedor Backend com foco em **Java** e **Node.js**, especializado na construção de **APIs RESTful** e microsserviços escaláveis. Experiência em **PostgreSQL/MySQL**, testes automatizados com **JUnit5**, e práticas de qualidade de código. Conhecimento em **Docker** e **AWS** para conteinerização e deploy, além de diferencial em **Frontend** com **React.js (Vite)**.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Job Statistics
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dev-emartins&theme=github_dark" width="100%">
+## Expanding the Oxlint configuration
 
-<p>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=dev-emartins&theme=github_dark&utcOffset=-3" width="49.6%"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dev-emartins&theme=github_dark" width="49.6%" />
-</p>
-
-### Learning
-
-<table>
-    <tr>
-        <td width=60>
-            <img alt="Java" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Java.svg">
-        </td> 
-        <td width=60>
-            <img alt="Node.js" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/NodeJS.svg">
-        </td>
-        <td width=60>
-            <img alt="React" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/React.svg">
-        </td>
-        <td width=60>
-            <img alt="Spring Boot" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Spring Boot.svg">
-        </td>
-        <td width=60>
-            <img alt="PostgreSQL" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/PostgreSQL.svg">
-        </td>
-        <td width=60>
-            <img alt="MongoDB" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/MongoDB.svg">
-        </td>
-        <td width=60>
-            <img alt="Docker" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Docker.svg">
-        </td>
-        <td width=60>
-            <img alt="Kubernetes" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Kubernetes.svg">
-        </td>
-        <td width=60>
-            <img alt="AWS" src="https://github.com/gui-bus/TechIcons/blob/main/Dark/AWS.svg">
-        </td>
-    </tr>
-</table>
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.

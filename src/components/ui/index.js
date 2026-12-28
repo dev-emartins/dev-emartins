@@ -8,3 +8,4 @@ export { default as Input } from "./Input";
 export { default as Modal } from "./Modal";
 export { default as TextArea } from "./TextArea";
 export { default as TypeWriter } from "./TypeWriter";
+export { Github, Instagram, Linkedin, Envelop } from "./Icons";

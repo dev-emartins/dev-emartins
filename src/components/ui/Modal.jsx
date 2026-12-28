@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import PropTypes from "prop-types";
-import { FaCircleXmark } from "react-icons/fa6";
+import { CircleX } from "lucide-react";
 
 function Modal({ 
   isOpen, 
@@ -66,7 +66,7 @@ function Modal({
             className="text-foreground transition-colors cursor-pointer"
             aria-label="Fechar modal"
           >
-            <FaCircleXmark size={ 20 } />
+            <CircleX size={ 20 } />
           </button>
         </div>
 

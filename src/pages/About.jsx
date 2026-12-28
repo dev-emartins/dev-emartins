@@ -1,4 +1,4 @@
-import { FaDownload } from "react-icons/fa6";
+import { FileDown } from "lucide-react";
 import { Download, Image } from "@components/ui";
 import about_user from "@assets/about_user.webp";
 
@@ -31,7 +31,7 @@ function About(){
                 </p>
 
                 <Download 
-                    icon={ FaDownload }
+                    icon={ FileDown }
                     to="/files/curriculo.pdf" 
                     label="Download CV"                     
                 />

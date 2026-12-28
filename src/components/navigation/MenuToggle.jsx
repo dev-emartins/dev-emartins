@@ -1,4 +1,4 @@
-import { FaBarsStaggered, FaXmark } from "react-icons/fa6";
+import { Grid, X } from "lucide-react";
 import PropTypes from "prop-types";
 
 function MenuToggle({ isOpen, onClick, className = '' }) {
@@ -11,7 +11,7 @@ function MenuToggle({ isOpen, onClick, className = '' }) {
       onClick={ onClick }
       aria-label={ isOpen ? 'Fechar menu' : 'Abrir menu' }
     >
-      { isOpen ? <FaXmark /> : <FaBarsStaggered /> }
+      { isOpen ? <X /> : <Grid /> }
     </button>
   );
 }

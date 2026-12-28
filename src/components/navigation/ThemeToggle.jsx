@@ -1,4 +1,4 @@
-import { FaMoon, FaSun } from "react-icons/fa6";
+import { Moon, Sun } from "lucide-react";
 import { useTheme } from "@hooks/useTheme";
 
 function ThemeToggle() {
@@ -11,8 +11,8 @@ function ThemeToggle() {
       aria-label={theme === 'dark' ? 'Ativar modo claro' : 'Ativar modo escuro'}
     >
       {theme === 'dark' 
-        ? <FaSun />
-        : <FaMoon />
+        ? <Sun />
+        : <Moon />
       }
     </button>
   );

@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 import { useForm, ValidationError } from "@formspree/react";
-import { FaEnvelope, FaGithub, FaPhone, FaInstagram, FaLinkedin, FaMapLocation, FaPaperPlane, FaCircleExclamation, FaCircleCheck } from "react-icons/fa6";
+import { Mail, Phone, MapPin, Send, CircleAlert, CircleCheck } from "lucide-react";
 import { Social } from "@components/common";
-import { Button, Input, TextArea, Modal } from "@components/ui";
+import { Button, Input, TextArea, Modal, Github, Instagram, Linkedin } from "@components/ui";
 
 function Contact() {        
     const [formData, setFormData] = useState({
@@ -48,19 +48,19 @@ function Contact() {
 
     const redesSociais = [
         {
-            icon: FaGithub,
+            icon: Github,
             id: "github-link",
             href: "https://github.com/dev-emartins",
             label: "GitHub"
         },
         {
-            icon: FaLinkedin,
+            icon: Linkedin,
             id: "linkedin-link",
             href: "https://www.linkedin.com/in/everaldomartins",
             label: "LinkedIn"
         },
         {
-            icon: FaInstagram,
+            icon: Instagram,
             id: "instagram-link",
             href: "https://www.instagram.com/dev_emartins",
             label: "Instagram"
@@ -77,7 +77,7 @@ function Contact() {
                     <div className="space-y-4">
                         <div className="flex items-center space-x-3">
                             <div className="p-3 bg-(--foreground) text-(--background) rounded-full">
-                                <FaEnvelope className="text-xl" />
+                                <Mail className="text-xl" />
                             </div>
                             <div className="text-sm">
                                 <h3 className="font-semibold">Email</h3>
@@ -87,7 +87,7 @@ function Contact() {
                         
                         <div className="flex items-center space-x-3">
                             <div className="p-3 bg-(--foreground) text-(--background) rounded-full">
-                                <FaPhone className="text-xl" />
+                                <Phone className="text-xl" />
                             </div>
                             <div className="text-sm">
                                 <h3 className="font-semibold">Telefone</h3>
@@ -97,7 +97,7 @@ function Contact() {
                         
                         <div className="flex items-center space-x-3">
                             <div className="p-3 bg-(--foreground) text-(--background) rounded-full">
-                                <FaMapLocation className="text-xl" />
+                                <MapPin className="text-xl" />
                             </div>
                             <div className="text-sm">
                                 <h3 className="font-semibold ">Localização</h3>
@@ -152,7 +152,7 @@ function Contact() {
                     {/* Mensagem de erro */}
                     {state.errors && (
                         <div className="w-full p-4 bg-background border border-button rounded-lg flex items-center gap-3">
-                            <FaCircleExclamation className="text-foreground text-xl" />
+                            <CircleAlert className="text-foreground text-xl" />
                             <div>
                                 <span className="text-foreground font-semibold">Erro ao enviar a mensagem. </span>
                                 <span className="text-foreground">
@@ -253,7 +253,7 @@ function Contact() {
                         </div>
                         
                         <Button 
-                            icon={ FaPaperPlane }
+                            icon={ Send }
                             type="submit"
                             text={ state.submitting ? "Enviando..." : "Enviar formulário" }
                             disabled={ state.submitting }
@@ -271,7 +271,7 @@ function Contact() {
                 size="md"
             >
                 <div className="text-center space-y-6">
-                    <FaCircleCheck className="text-6xl text-foreground mx-auto" />
+                    <CircleCheck className="text-6xl text-foreground mx-auto" />
                     <p className="text-foreground/80 max-w-md mx-auto">
                         Obrigado pelo contato! Sua mensagem foi enviada com sucesso. 
                         Entrarei em contato o mais breve possível.
@@ -279,7 +279,7 @@ function Contact() {
                     <Button 
                         onClick={ handleCloseModal }
                         text="Enviar nova mensagem"
-                        icon={ FaPaperPlane }
+                        icon={ Send }
                     />
                 </div>
             </Modal>

@@ -1,30 +1,30 @@
-import { FaRegCircleQuestion , FaLinkedin, FaInstagram, FaGithub, FaEnvelope } from "react-icons/fa6";
-import { TypeWriter, ButtonLink, Image } from "@components/ui";
+import { CircleHelp } from "lucide-react";
+import { TypeWriter, ButtonLink, Image, Github, Instagram, Linkedin, Envelop } from "@components/ui";
 import { Social } from "@components/common";
 import user from "@assets/user.webp";
 
 function Home(){    
     const redesSociais = [
         {
-            icon: FaEnvelope,
+            icon: Envelop,
             id: "email-link",
             href: "mailto:dev.everaldomartins@gmail.com",
             label: "E-mail"
         },
         {
-            icon: FaGithub,
+            icon: Github,
             id: "github-link",
             href: "https://github.com/dev-emartins",
             label: "GitHub"
         },
         {
-            icon: FaLinkedin,
+            icon: Linkedin,
             id: "linkedin-link",
             href: "https://www.linkedin.com/in/everaldomartins",
             label: "LinkedIn"
         },
         {
-            icon: FaInstagram,
+            icon: Instagram,
             id: "instagram-link",
             href: "https://www.instagram.com/dev_emartins",
             label: "Instagram"
@@ -63,7 +63,7 @@ function Home(){
                     ))}                          
                 </div>
                 <div className="w-full p-4 flex justify-center lg:justify-start items-center">
-                    <ButtonLink icon={ FaRegCircleQuestion } text="Saiba mais" link="/about" />
+                    <ButtonLink icon={ CircleHelp } text="Saiba mais" link="/about" />
                 </div>
             </div>
             <div className="w-full lg:w-2/5 pt-3 flex justify-center items-center">                

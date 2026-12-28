@@ -1,5 +1,5 @@
 import { isRouteErrorResponse, useRouteError } from "react-router-dom";
-import { FaChevronLeft } from "react-icons/fa6";
+import { CircleChevronLeft } from "lucide-react";
 import figure from "@assets/figure.webp";
 import { ButtonLink, Image } from "@components/ui";
 
@@ -33,7 +33,7 @@ function ErrorPage(){
                 <p className="text-xl">{ translateStatusText(error.statusText) }</p>
                 <div className="w-full max-w-7xl flex justify-center items-center py-5">
                     <ButtonLink 
-                        icon={ FaChevronLeft } 
+                        icon={ CircleChevronLeft } 
                         text="Voltar" 
                         link="/" 
                     />
