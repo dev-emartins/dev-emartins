@@ -73,7 +73,12 @@ function Contact() {
                 
                 {/* Lado esquerdo - Informações de contato */}
                 <div className="w-full lg:w-1/2 p-3 flex flex-col justify-center items-start gap-4">
-                    <h2 className="text-2xl mb-4">Informações de Contato</h2>
+                    <h2
+                        id="skills-title"
+                        className="text-xl md:text-2xl uppercase font-bold tracking-tight"
+                        >
+                        Informações de Contato
+                    </h2>
                     <div className="space-y-4">
                         <div className="flex items-center space-x-3">
                             <div className="p-3 bg-(--foreground) text-(--background) rounded-full">
@@ -107,7 +112,12 @@ function Contact() {
                     </div>
 
                     <div className="py-4 pt-5">
-                        <h2 className="text-2xl mb-4">Redes sociais</h2>
+                        <h2
+                            id="skills-title"
+                            className="text-xl md:text-2xl uppercase font-bold tracking-tight mb-4"
+                            >
+                            Redes sociais
+                        </h2>
                         <div className="flex space-x-4">
                             {redesSociais.map((item, index) => (
                                 <Social 
@@ -132,9 +142,12 @@ function Contact() {
 
                 {/* Lado direito - Formulário com Formspree */}
                 <div className="w-full lg:w-1/2 p-3 flex flex-col justify-start items-start gap-4">
-                    <h1 className="w-full text-2xl">
+                    <h2
+                        id="skills-title"
+                        className="text-xl md:text-2xl uppercase font-bold tracking-tight"
+                        >
                         Entre em Contato
-                    </h1>
+                    </h2>
 
                     <p className="text-sm text-justify max-w-3xl">
                         Tem um projeto em mente? Vamos conversar! Estou sempre aberto a novas oportunidades e colaborações

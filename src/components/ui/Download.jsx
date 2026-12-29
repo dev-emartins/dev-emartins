@@ -7,7 +7,7 @@ function Download({
     download = "download"
 }){
     return (
-        <div className="w-full py-5 flex justify-center lg:justify-start items-center">
+        <div className="w-fit py-5 flex justify-center lg:justify-start items-center">
             <a 
             href= { to }
             target="_blank" 
@@ -16,7 +16,7 @@ function Download({
             className="not-visited:w-fit flex justify-between items-center gap-2 bg-button text-button-text px-8 py-3 rounded-full hover:bg-button/80"
             rel="noopener noreferrer"
             >
-                <Icon className="text-xl" /> 
+                <Icon size={20} /> 
                 <span className="font-sans font-medium text-sm">{ label }</span>
             </a>
         </div>

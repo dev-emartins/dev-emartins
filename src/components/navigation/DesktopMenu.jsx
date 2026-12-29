@@ -9,7 +9,7 @@ function DesktopMenu({ className = '' }) {
         <NavLink
           key={ item.id }
           to={ item.to }
-          className="py-2 px-4 rounded-full transition-colors font-medium text-base hover:bg-button/10 cursor-pointer"
+          className="py-2 p-4 rounded-full transition-colors font-medium text-sm hover:bg-button/10 cursor-pointer"
         >
           { item.label }
         </NavLink>
